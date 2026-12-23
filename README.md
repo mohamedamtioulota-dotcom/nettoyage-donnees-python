@@ -16,11 +16,11 @@ Nettoyage d'un fichier Excel de données fictives avec pandas.
 | Valeurs manquantes (hors doublons) | 30 | 0 |
 
 ## Aperçu
-![Avant](avant.png)
-![Après](apres.png)
+![Avant](data_avant_nettoyer.png)
+![Après](data_après_nettoyage.png)
 
 ## Lancer
-```bash
-pip install pandas openpyxl
-python nettoyage.py
+## Lancer
+Ouvrir `nettoyage.ipynb` dans Google Colab ou Jupyter,
+importer `data_exercice.xlsx`, puis exécuter les cellules.
 ```
